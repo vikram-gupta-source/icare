@@ -1,0 +1,28 @@
+# i-Care Diagnostic & Dialysis Center - Robots.txt
+# This file tells search engines how to crawl and index the website
+
+# Allow all search engines to crawl the entire site
+User-agent: *
+Allow: /
+Allow: /*.xml
+Allow: /*.json
+Allow: /index.html
+
+# Disallow admin and private directories (if they exist)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /cache/
+
+# Specific rules for Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Specific rules for Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://icare-govandi.com/sitemap.xml
